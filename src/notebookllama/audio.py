@@ -64,10 +64,10 @@ class VoiceConfig(BaseModel):
     """Configuration for voice settings"""
 
     speaker1_voice_id: str = Field(
-        default="nPczCjzI2devNBz1zQrb", description="Voice ID for speaker 1"
+        default="8dEUmyPMdDdK91vboYih", description="Voice ID for speaker 1"
     )
     speaker2_voice_id: str = Field(
-        default="Xb7hH8MSUJpSbSDYk0k2", description="Voice ID for speaker 2"
+        default="BFd5oBc2DDna33pSi4Gf", description="Voice ID for speaker 2"
     )
     model_id: str = Field(
         default="eleven_turbo_v2_5", description="ElevenLabs model ID"

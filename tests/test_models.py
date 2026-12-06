@@ -209,8 +209,8 @@ def test_managed_documents() -> None:
 def test_voice_config_defaults():
     """Test VoiceConfig default values"""
     config = VoiceConfig()
-    assert config.speaker1_voice_id == "nPczCjzI2devNBz1zQrb"
-    assert config.speaker2_voice_id == "Xb7hH8MSUJpSbSDYk0k2"
+    assert config.speaker1_voice_id == "8dEUmyPMdDdK91vboYih"
+    assert config.speaker2_voice_id == "BFd5oBc2DDna33pSi4Gf"
     assert config.model_id == "eleven_turbo_v2_5"
     assert config.output_format == "mp3_22050_32"
 
